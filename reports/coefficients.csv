@@ -1,0 +1,35 @@
+model,term,coef
+volume,intercept,846.205793604
+volume,volume_ml,169.341439395
+multiple,intercept,6090.912979494
+multiple,volume_ml,174.317173974
+multiple,markdown,-1498.039190288
+multiple,segment_Восточная / Арабская,-2929.153738740
+multiple,segment_Прочие,-3594.341821631
+multiple,segment_Селективная / Нишевая,-1457.684804629
+multiple,kind_духи,3451.957859901
+multiple,kind_одеколон,-1888.078264108
+multiple,kind_туалетная вода,-4493.937385465
+multiple,gender_Для женщин,-4692.874862858
+multiple,gender_Для мужчин,-4558.729304078
+multiple,country_Великобритания,-1161.250743861
+multiple,country_Италия,-3261.401367837
+multiple,country_ОАЭ,-6071.768058051
+multiple,country_Прочие,-2162.004712597
+multiple,country_США,-536.624533134
+log,intercept,6.123798447
+log,volume_ml,0.839253188
+log,markdown,-0.068821958
+log,segment_Восточная / Арабская,-0.179601107
+log,segment_Прочие,-0.304850903
+log,segment_Селективная / Нишевая,0.010278375
+log,kind_духи,0.427870956
+log,kind_одеколон,-0.062316526
+log,kind_туалетная вода,-0.467872164
+log,gender_Для женщин,-0.453334881
+log,gender_Для мужчин,-0.412695411
+log,country_Великобритания,-0.052021063
+log,country_Италия,-0.214247643
+log,country_ОАЭ,-1.032736306
+log,country_Прочие,-0.266773264
+log,country_США,-0.182934623

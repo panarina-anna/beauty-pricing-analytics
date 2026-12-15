@@ -1,0 +1,42 @@
+field,value,n,percent
+segment,Люкс / Элитная,3661,49.57
+segment,Селективная / Нишевая,3063,41.47
+segment,Восточная / Арабская,415,5.62
+segment,Нет данных,108,1.46
+segment,Celebrity,107,1.45
+segment,"Люкс / Элитная, Винтажная",27,0.37
+segment,Не определено,5,0.07
+gender,Унисекс,3102,42.0
+gender,Для женщин,3021,40.9
+gender,Для мужчин,1244,16.84
+gender,Нет данных,19,0.26
+country,Франция,3675,49.76
+country,Италия,981,13.28
+country,США,815,11.03
+country,ОАЭ,407,5.51
+country,Великобритания,405,5.48
+country,Испания,200,2.71
+country,Швеция,144,1.95
+country,Нет данных,124,1.68
+country,Оман,119,1.61
+country,Германия,102,1.38
+country,Нидерланды,63,0.85
+country,Дания,61,0.83
+country,Швейцария,54,0.73
+country,Япония,46,0.62
+country,Бельгия,46,0.62
+country,Австралия,44,0.6
+country,Турция,31,0.42
+country,Греция,24,0.32
+country,Россия,21,0.28
+country,Канада,6,0.08
+country,Бахрейн,4,0.05
+country,Саудовская Аравия,4,0.05
+country,Польша,4,0.05
+country,Армения,3,0.04
+country,Словакия,1,0.01
+country,Украина,1,0.01
+country,Португалия,1,0.01
+availability,https://schema.org/InStock,6464,87.52
+availability,https://schema.org/OutOfStock,922,12.48
+concentration,Нет данных,7386,100.0

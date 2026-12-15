@@ -9,3 +9,8 @@ env/
 .idea/
 .DS_Store
 Thumbs.db
+data/*.db*
+data/raw/*.csv
+data/processed/
+reports/predictions.csv
+.pytest_cache/
