@@ -2,9 +2,9 @@ digraph schema {
   graph [rankdir=LR, bgcolor="white", nodesep=0.16, ranksep=0.65, pad=0.05];
   node [shape=record, fontname="DejaVu Sans", fontsize=13, margin="0.14,0.10", color="#28516b", style=filled, fillcolor="#f5f8fa"];
   edge [fontname="DejaVu Sans", fontsize=12, color="#28516b", dir=both, arrowhead=crow, arrowtail=tee];
-  brands [label="{brands|PK  brand_id\l|brand_name\l}"];
-  products [label="{products|PK  product_id\lFK  brand_id\l|product_url\lproduct_name\lsegment\lcountry\lgender\lrelease_year\lconcentration\lgroups\lsillage\llongevity\lrating\lreviews_count\l}"];
-  offers [label="{offers|PK  offer_id\lFK  product_id\l|sku\loffer_name\lprice\lcurrency\lavailability\l}"];
+  brands [label="{{brands|PK  brand_id\l|brand_name\l}}"];
+  products [label="{{products|PK  product_id\lFK  brand_id\l|product_url\lproduct_name\lsegment\lcountry\lgender\lrelease_year\lconcentration\lgroups\lsillage\llongevity\lrating\lreviews_count\l}}"];
+  offers [label="{{offers|PK  offer_id\lFK  product_id\l|sku\loffer_name\lprice\lcurrency\lavailability\l}}"];
   brands -> products;
   products -> offers;
 }
